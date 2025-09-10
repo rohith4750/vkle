@@ -1,0 +1,70 @@
+/* Global styles for fixed layout */
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+#root {
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Allow scrolling only in the main content area */
+.ant-layout-content {
+  overflow: hidden;
+}
+
+.main-content {
+  overflow-y: auto !important;
+  overflow-x: hidden;
+}
+
+.demo-logo-vertical {
+  height: 32px;
+  margin: 16px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+.ant-layout-sider-collapsed .demo-logo-vertical {
+  margin: 16px 8px;
+}
+
+.ant-layout-sider-collapsed .demo-logo-vertical span {
+  display: none;
+}
+
+/* Custom styles for better appearance */
+.ant-layout-header {
+  box-shadow: 0 1px 4px rgba(0, 21, 41, 0.08);
+  background: #fff;
+}
+
+.ant-layout-content {
+  background: #f0f2f5;
+}
+
+.ant-menu-dark {
+  background: #001529;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .ant-layout-sider {
+    position: fixed !important;
+    height: 100vh;
+    left: 0;
+    top: 0;
+    z-index: 999;
+  }
+  
+  .ant-layout {
+    margin-left: 0;
+  }
+}
